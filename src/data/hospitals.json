@@ -1,0 +1,76 @@
+[
+  [
+    "Dadar Community",
+    19.019,
+    72.846,
+    4,
+    5,
+    0,
+    ["Trauma team", "Blood bank"],
+    2
+  ],
+  [
+    "Parel Medical",
+    19.002,
+    72.842,
+    9,
+    14,
+    3,
+    ["Cardiologist", "Trauma team", "Ventilator", "Blood bank"],
+    1
+  ],
+  [
+    "Sion Central",
+    19.039,
+    72.861,
+    12,
+    10,
+    4,
+    [
+      "Cardiologist",
+      "Neurosurgeon",
+      "Ventilator",
+      "Blood bank",
+      "Trauma team",
+      "Obstetrician"
+    ],
+    3
+  ],
+  [
+    "Mahim General",
+    19.037,
+    72.839,
+    10,
+    4,
+    1,
+    ["Obstetrician", "Ventilator", "Blood bank"],
+    6
+  ],
+  [
+    "Byculla City",
+    18.978,
+    72.834,
+    17,
+    18,
+    5,
+    [
+      "Cardiologist",
+      "Neurosurgeon",
+      "Ventilator",
+      "Blood bank",
+      "Trauma team",
+      "Obstetrician"
+    ],
+    4
+  ],
+  [
+    "Worli Health",
+    19.011,
+    72.819,
+    11,
+    8,
+    2,
+    ["Cardiologist", "Ventilator"],
+    null
+  ]
+]
